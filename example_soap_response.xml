@@ -1,0 +1,217 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
+    <env:Header xmlns:env="http://schemas.xmlsoap.org/soap/envelope/"/>
+    <soapenv:Body>
+        <tns:getPublicShipmentDetailsResponse
+                xmlns:tns="http://www.schenker.com/CustomerServices/eBusiness/ShipmentService/v3">
+            <out>
+                <v4:RequestID xmlns:v4="http://www.schenker.com/SGI/v4_0">NGES-TRACKING- 1442553867</v4:RequestID>
+                <v4:TimeOfRequest xmlns:v4="http://www.schenker.com/SGI/v4_0">2015-06- 29T12:15:21.456+02:00</v4:TimeOfRequest>
+                <v4:Shipment TransportMode="4" Index="0" DataSourceID="cis" xmlns:v4="http://www.schenker.com/SGI/v4_0">
+                    <v4:ShipmentInfo>
+                        <ns2:ShipmentBasicInfo xmlns:ns2="http://www.schenker.com/SGI/v4_0"
+                                               xmlns:ns3="http://www.schenker.com/CustomerServices/eBusiness/ShipmentServicePublic/v1">
+                            <ns2:UniqueID>01234567891011</ns2:UniqueID>
+                            <ns2:ShipmentNumberExport>6852307606</ns2:ShipmentNumberExport>
+                            <ns2:ShipmentNumberImport/>
+                            <ns2:Location type="DEP">
+                                <ns2:LocationID isoCountry="DZ" codeType="UNLOCODE">DFW</ns2:LocationID>
+                                <ns2:LocationName>DALLAS/FORT WORTH IN</ns2:LocationName>
+                            </ns2:Location>
+                            <ns2:Location type="DES">
+                                <ns2:LocationID isoCountry="TR" codeType="UNLOCODE">IST</ns2:LocationID>
+                                <ns2:LocationName>ISTANBUL</ns2:LocationName>
+                            </ns2:Location>
+                            <ns2:DateAndTimes type="84">
+                                <ns2:Date>2014-08-07Z</ns2:Date>
+                            </ns2:DateAndTimes>
+                            <ns2:DateAndTimes type="132">
+                                <ns2:Date>2014-09-02Z</ns2:Date>
+                                <ns2:Time>16:00:00Z</ns2:Time>
+                            </ns2:DateAndTimes>
+                            <ns2:DateAndTimes type="133">
+                                <ns2:Date>2014-09-01Z</ns2:Date>
+                                <ns2:Time>23:00:00Z</ns2:Time>
+                            </ns2:DateAndTimes>
+                            <ns2:ConsignmentMeasurements type="Piece">
+                                <ns2:MeasureValue unit="">1</ns2:MeasureValue>
+                            </ns2:ConsignmentMeasurements>
+                            <ns2:ConsignmentMeasurements type="ABJ">
+                                <ns2:MeasureValue unit="CBM">0.033</ns2:MeasureValue>
+                            </ns2:ConsignmentMeasurements>
+                            <ns2:ConsignmentMeasurements type="G">
+                                <ns2:MeasureValue unit="KGS">103.000</ns2:MeasureValue>
+                            </ns2:ConsignmentMeasurements>
+                            <ns2:StatusEventList>
+                                <ns2:StatusEvent Index="0">
+                                    <ns2:Status>POD</ns2:Status>
+                                    <ns2:Date>2014-09-02+01:00</ns2:Date>
+                                    <ns2:Time>17:00:00+01:00</ns2:Time>
+                                    <ns2:OccurredAt>
+                                        <ns2:LocationID isoCountry="TR" codeType="UNLOCODE">ISTANBUL</ns2:LocationID>
+                                        <ns2:LocationName>ISTANBUL</ns2:LocationName>
+                                    </ns2:OccurredAt>
+                                    <ns2:Created>
+                                        <ns2:Datetime>2014-09-02T18:46:11.000+03:00</ns2:Datetime>
+                                    </ns2:Created>
+                                    <ns2:StatusInfo type="StatusEventText">PROOF OF DELIVERY TO CUSTOMER</ns2:StatusInfo>
+                                    <ns2:Remark>000;PROOF OF DELV TO CUSTOMER#</ns2:Remark>
+                                    <ns2:Milestone>true</ns2:Milestone>
+                                    <ns2:Valid>true</ns2:Valid>
+                                </ns2:StatusEvent>
+                                <ns2:StatusEvent Index="1">
+                                    <ns2:Status>DRB</ns2:Status>
+                                    <ns2:Date>2014-09-02+01:00</ns2:Date>
+                                    <ns2:Time>16:00:00+01:00</ns2:Time>
+                                    <ns2:OccurredAt>
+                                        <ns2:LocationID isoCountry="TR" codeType="UNLOCODE">ISTANBUL</ns2:LocationID>
+                                        <ns2:LocationName>ISTANBUL</ns2:LocationName>
+                                    </ns2:OccurredAt>
+                                    <ns2:Created>
+                                        <ns2:Datetime>2014-09-02T18:45:54.000+03:00</ns2:Datetime>
+                                    </ns2:Created>
+                                    <ns2:StatusInfo type="StatusEventText">DOCUMENTS RELEASED TO BROKER</ns2:StatusInfo>
+                                    <ns2:Remark>000;DOCUMENTS RELEASED TO BRO#</ns2:Remark>
+                                    <ns2:Milestone>true</ns2:Milestone>
+                                    <ns2:Valid>true</ns2:Valid>
+                                </ns2:StatusEvent>
+                                <ns2:StatusEvent Index="2">
+                                    <ns2:Status>RDD</ns2:Status>
+                                    <ns2:Date>2014-09-02+01:00</ns2:Date>
+                                    <ns2:Time>15:00:00+01:00</ns2:Time>
+                                    <ns2:OccurredAt>
+                                        <ns2:LocationID isoCountry="NL" codeType="UNLOCODE">AMSTERDAM</ns2:LocationID>
+                                        <ns2:LocationName>AMSTERDAM</ns2:LocationName>
+                                    </ns2:OccurredAt>
+                                    <ns2:Created>
+                                        <ns2:Datetime>2014-09-02T17:45:20.000+02:00</ns2:Datetime>
+                                    </ns2:Created>
+                                    <ns2:StatusInfo type="StatusEventText">REQUESTED DELV DATE TO CN</ns2:StatusInfo>
+                                    <ns2:Remark>PLANNED DELV DATE TO CN</ns2:Remark>
+                                    <ns2:Milestone>false</ns2:Milestone>
+                                    <ns2:Valid>true</ns2:Valid>
+                                </ns2:StatusEvent>
+                                <ns2:StatusEvent Index="3">
+                                    <ns2:Status>DEP</ns2:Status>
+                                    <ns2:Date>2014-09-01+01:00</ns2:Date>
+                                    <ns2:Time>17:00:00+01:00</ns2:Time>
+                                    <ns2:OccurredAt>
+                                        <ns2:LocationID isoCountry="US" codeType="UNLOCODE">DALLAS/FORT WORTH INTL, TX</ns2:LocationID>
+                                        <ns2:LocationName>DALLAS/FORT WORTH INTL, TX</ns2:LocationName>
+                                    </ns2:OccurredAt>
+                                    <ns2:Created>
+                                        <ns2:Datetime>2014-09-02T17:44:00.000+02:00</ns2:Datetime>
+                                    </ns2:Created>
+                                    <ns2:StatusInfo type="StatusEventText">DEPARTURE/CONFIRMED ON BOARD</ns2:StatusInfo>
+                                    <ns2:Remark>000;DEPT/CFMD ON BOARD#</ns2:Remark>
+                                    <ns2:Milestone>true</ns2:Milestone>
+                                    <ns2:Valid>true</ns2:Valid>
+                                </ns2:StatusEvent>
+                                <ns2:StatusEvent Index="4">
+                                    <ns2:Status>BKD</ns2:Status>
+                                    <ns2:Date>2014-09-01+01:00</ns2:Date>
+                                    <ns2:Time>15:00:00+01:00</ns2:Time>
+                                    <ns2:OccurredAt>
+                                        <ns2:LocationID isoCountry="US" codeType="UNLOCODE">DALLAS/FORT WORTH INTL, TX</ns2:LocationID>
+                                        <ns2:LocationName>DALLAS/FORT WORTH INTL, TX</ns2:LocationName>
+                                    </ns2:OccurredAt>
+                                    <ns2:Created>
+                                        <ns2:Datetime>2014-09-02T17:48:41.000+02:00</ns2:Datetime>
+                                    </ns2:Created>
+                                    <ns2:StatusInfo type="StatusEventText">BOOKED ON FLIGHT/VESSEL</ns2:StatusInfo>
+                                    <ns2:Remark>000;ZZ 123/45 01.09.14 12:00#</ns2:Remark>
+                                    <ns2:Milestone>true</ns2:Milestone>
+                                    <ns2:Valid>true</ns2:Valid>
+                                </ns2:StatusEvent>
+                                <ns2:StatusEvent Index="5">
+                                    <ns2:Status>PUP</ns2:Status>
+                                    <ns2:Date>2014-09-01+01:00</ns2:Date>
+                                    <ns2:Time>15:00:00+01:00</ns2:Time>
+                                    <ns2:OccurredAt>
+                                        <ns2:LocationID isoCountry="US" codeType="UNLOCODE">DALLAS/FORT WORTH INTL, TX</ns2:LocationID>
+                                        <ns2:LocationName>DALLAS/FORT WORTH INTL, TX</ns2:LocationName>
+                                    </ns2:OccurredAt>
+                                    <ns2:Created>
+                                        <ns2:Datetime>2014-09-02T17:43:47.000+02:00</ns2:Datetime>
+                                    </ns2:Created>
+                                    <ns2:StatusInfo type="StatusEventText">PICK UP FROM CUSTOMER</ns2:StatusInfo>
+                                    <ns2:Remark>000;PICK UP FROM CUSTOMER#</ns2:Remark>
+                                    <ns2:Milestone>true</ns2:Milestone>
+                                    <ns2:Valid>true</ns2:Valid>
+                                </ns2:StatusEvent>
+                                <ns2:StatusEvent Index="6">
+                                    <ns2:Status>CBK</ns2:Status>
+                                    <ns2:Date>2014-09-01+01:00</ns2:Date>
+                                    <ns2:Time>10:40:00+01:00</ns2:Time>
+                                    <ns2:OccurredAt>
+                                        <ns2:LocationID isoCountry="US" codeType="UNLOCODE">DALLAS/FORT WORTH INTL, TX</ns2:LocationID>
+                                        <ns2:LocationName>DALLAS/FORT WORTH INTL, TX</ns2:LocationName>
+                                    </ns2:OccurredAt>
+                                    <ns2:Created>
+                                        <ns2:Datetime>2014-09-01T10:40:09.000+02:00</ns2:Datetime>
+                                    </ns2:Created>
+                                    <ns2:StatusInfo type="StatusEventText">CUSTOMER BOOKING</ns2:StatusInfo>
+                                    <ns2:Remark>000;Customer Booking 8539262900 edi</ns2:Remark>
+                                    <ns2:Milestone>false</ns2:Milestone>
+                                    <ns2:Valid>true</ns2:Valid>
+                                </ns2:StatusEvent>
+                            </ns2:StatusEventList>
+                            <ns2:LastEvent>POD</ns2:LastEvent>
+                            <ns2:EventDateTime>2014-09-02T17:00:00.000+02:00</ns2:EventDateTime>
+                        </ns2:ShipmentBasicInfo>
+                        <ns2:MailAddressExport xmlns:ns2="http://www.schenker.com/SGI/v4_0"
+                                               xmlns:ns3="http://www.schenker.com/CustomerServices/eBusiness/ShipmentServicePu blic/v1">CIS-
+                            Support.Integration@dbschenker.com</ns2:MailAddressExport>
+
+                        <ns2:M_Number xmlns:ns2="http://www.schenker.com/SGI/v4_0"
+                                      xmlns:ns3="http://www.schenker.com/CustomerServices/eBusiness/ShipmentServicePu blic/v1">MAWB1234567</ns2:M_Number>
+                        <ns2:H_Number xmlns:ns2="http://www.schenker.com/SGI/v4_0"
+                                      xmlns:ns3="http://www.schenker.com/CustomerServices/eBusiness/ShipmentServicePu blic/v1">AWB12345678</ns2:H_Number>
+                        <ns2:TermOfDelivery xmlns:ns2="http://www.schenker.com/SGI/v4_0"
+                                            xmlns:ns3="http://www.schenker.com/CustomerServices/eBusiness/ShipmentServicePu blic/v1">cost and
+                            freight</ns2:TermOfDelivery>
+                        <ns2:AdditionalReference index="0" xmlns:ns2="http://www.schenker.com/SGI/v4_0"
+                                                 xmlns:ns3="http://www.schenker.com/CustomerServices/eBusiness/ShipmentServicePu blic/v1">
+                            <ns2:qualifier>SEC</ns2:qualifier>
+                            <ns2:value>SPX by KC</ns2:value>
+                        </ns2:AdditionalReference>
+                        <ns2:AdditionalReference index="1" xmlns:ns2="http://www.schenker.com/SGI/v4_0"
+                                                 xmlns:ns3="http://www.schenker.com/CustomerServices/eBusiness/ShipmentServicePu blic/v1">
+                            <ns2:qualifier>DID</ns2:qualifier>
+                            <ns2:value>8238914157/1</ns2:value>
+                        </ns2:AdditionalReference>
+                        <ns2:AdditionalReference index="2" xmlns:ns2="http://www.schenker.com/SGI/v4_0" xmlns:ns3="http://www.schenker.com/CustomerServices/eBusiness/ShipmentServicePu
+blic/v1">
+                            <ns2:qualifier>SVL</ns2:qualifier>
+                            <ns2:value>DSBX</ns2:value>
+                        </ns2:AdditionalReference>
+                        <ns2:ExportBranchName xmlns:ns2="http://www.schenker.com/SGI/v4_0"
+                                              xmlns:ns3="http://www.schenker.com/CustomerServices/eBusiness/ShipmentServicePu
+blic/v1">SI DALLAS</ns2:ExportBranchName>
+                        <ns2:MailAddressImport xmlns:ns2="http://www.schenker.com/SGI/v4_0"
+                                               xmlns:ns3="http://www.schenker.com/CustomerServices/eBusiness/ShipmentServicePu
+blic/v1"/>
+                        <ns2:TypeOfService xmlns:ns2="http://www.schenker.com/SGI/v4_0"
+                                           xmlns:ns3="http://www.schenker.com/CustomerServices/eBusiness/ShipmentServicePu
+blic/v1">pd</ns2:TypeOfService>
+                        <ns2:FlightNumber1 xmlns:ns2="http://www.schenker.com/SGI/v4_0"
+                                           xmlns:ns3="http://www.schenker.com/CustomerServices/eBusiness/ShipmentServicePu
+blic/v1">ZZ 123/45</ns2:FlightNumber1>
+                        <ns2:FlightNumber2 xmlns:ns2="http://www.schenker.com/SGI/v4_0"
+                                           xmlns:ns3="http://www.schenker.com/CustomerServices/eBusiness/ShipmentServicePu
+blic/v1"/>
+                        <v4:ConsignmentID Type="AWB">
+                            <v4:value>AWB12345678</v4:value>
+                        </v4:ConsignmentID>
+                    </v4:ShipmentInfo>
+                </v4:Shipment>
+                <v4:message xmlns:v4="http://www.schenker.com/SGI/v4_0">
+                    <v4:Severity>ERROR</v4:Severity>
+                    <v4:Code>TEC-002</v4:Code>
+                    <v4:Text></v4:Text>
+                    <v4:DateTime>2015-06-29T12:15:39.561+02:00</v4:DateTime>
+                    <v4:Domain>au</v4:Domain>
+                </v4:message>
+            </out>
+        </tns:getPublicShipmentDetailsResponse>
+    </soapenv:Body>
+</soapenv:Envelope>
